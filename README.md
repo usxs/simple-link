@@ -1,5 +1,9 @@
 # 简链
 
+<!-- no-claude-badge:start -->
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-dc2626.svg)](./LICENSE) [![Anthropic Claude: Prohibited](https://img.shields.io/badge/Anthropic_Claude-Prohibited-111827.svg)](./CLAUDE.md)
+<!-- no-claude-badge:end -->
+
 一个可以部署在 Cloudflare Workers 上的公益短链接服务。无需注册，粘贴即用；每天 10 条、同时保留 30 条；没有广告，也不做用户追踪。
 
 界面和「简单博客」共用一套黑白设计：同一组颜色变量、同样的 Inter / JetBrains Mono 字体、同样的留白和边框。纯 HTML / CSS / JavaScript，没有前端框架和第三方统计脚本。

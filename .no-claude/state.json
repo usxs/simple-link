@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "enabled": true,
+  "options": {
+    "mode": "strict"
+  },
+  "backup": {
+    "LICENSE": {
+      "existed": false,
+      "content": null
+    },
+    "package.json": {
+      "existed": true,
+      "content": "{\n  \"name\": \"simple-link\",\n  \"version\": \"1.0.0\",\n  \"private\": true,\n  \"type\": \"module\",\n  \"description\": \"简链 — 可部署在 Cloudflare Workers 的公益短链接服务\",\n  \"scripts\": {\n    \"dev\": \"wrangler dev\",\n    \"deploy\": \"npm run db:migrate && wrangler deploy\",\n    \"deploy:prod\": \"npm run db:migrate:prod && wrangler deploy --config wrangler.production.jsonc\",\n    \"db:migrate\": \"wrangler d1 migrations apply DB --remote\",\n    \"db:migrate:local\": \"wrangler d1 migrations apply DB --local\",\n    \"db:migrate:prod\": \"wrangler d1 migrations apply DB --remote --config wrangler.production.jsonc\",\n    \"tail\": \"wrangler tail\",\n    \"check\": \"wrangler deploy --dry-run --outdir .wrangler-dist\"\n  },\n  \"devDependencies\": {\n    \"wrangler\": \"^4.168.0\"\n  },\n  \"engines\": {\n    \"node\": \">=22.5\"\n  }\n}\n"
+    }
+  },
+  "updatedAt": "2026-12-23T07:58:23.291Z"
+}
